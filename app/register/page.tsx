@@ -47,6 +47,7 @@ export default function RegisterPage() {
       }
     } else {
       router.push("/raid");
+      router.refresh();
     }
   }
 

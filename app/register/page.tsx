@@ -46,7 +46,7 @@ export default function RegisterPage() {
         setError(response.error.message || "Something went wrong. Try later.");
       }
     } else {
-      router.push("/dashboard");
+      router.push("/raid");
     }
   }
 

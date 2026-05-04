@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #60a5fa;
+}
+
+@theme inline {
+  --font-satoshi: var(--font-satoshi);
+  --font-cabinet: var(--font-cabinet);
+}
+
+body {
+  font-family: var(--font-satoshi), sans-serif;
+}
+
+@layer base {
+  body {
+    @apply text-slate-100;
+  }
+}
+
+@layer components {
+  .bg-gradient {
+    @apply bg-linear-to-br from-[#0b0f2a] via-[#1b1440] to-[#0e2a47];
+  }
+
+  .glass {
+    @apply border border-white/10 bg-white/5 backdrop-blur-xl;
+  }
+
+  .label {
+    @apply font-cabinet mb-6 text-xs font-black tracking-[0.5em] text-blue-400 uppercase;
+  }
+
+  .input-glass {
+    @apply border border-white/10 bg-white/3 transition-all;
+  }
+
+  .input-error {
+    @apply border border-red-400 bg-white/3 transition-all;
+  }
+
+  .input-glass:focus,
+  .input-error:focus {
+    @apply border-blue-400/50 shadow-lg ring-0 shadow-blue-500/20 outline-none;
+  }
+
+  .skill-dot {
+    @apply h-2.5 w-2.5 rounded-full bg-slate-700;
+  }
+
+  .skill-dot.active {
+    @apply bg-blue-500 shadow-[0_0_10px_rgba(96,165,250,0.6)];
+  }
+
+  .timer-shadow {
+    text-shadow: 0 0 20px rgba(96, 165, 250, 0.4);
+  }
+  .gradient-text {
+    @apply bg-linear-to-br from-blue-400 to-purple-400;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
